@@ -2,7 +2,7 @@
 
 Building toward AI infrastructure engineering: systems and developer tools that make intelligent software reliable, practical, and useful.
 
-[LinkedIn](https://www.linkedin.com/in/stevenmcarmona/) · [GitHub](https://github.com/StevenMC06)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMyIgZmlsbD0id2hpdGUiLz48cGF0aCBmaWxsPSIjMEE2NkMyIiBkPSJNNSA5aDN2MTBINXptMS41LTVhMS43NSAxLjc1IDAgMSAwIDAgMy41IDEuNzUgMS43NSAwIDAgMCAwLTMuNXpNMTAgOWgzdjEuNGMuNy0xLjEgMS43LTEuNyAzLjItMS43IDIuNiAwIDMuOCAxLjYgMy44IDQuNFYxOWgtM3YtNS40YzAtMS40LS41LTItMS43LTItMS4zIDAtMi4zLjktMi4zIDIuM1YxOWgtM3oiLz48L3N2Zz4%3D&logoColor=white)](https://www.linkedin.com/in/stevenmcarmona/) [![X @CSteven240](https://img.shields.io/badge/%40CSteven240-000000?logo=x&logoColor=white)](https://x.com/CSteven240)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./portrait-dark.svg">
