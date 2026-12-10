@@ -13,10 +13,10 @@ Computer Science at the University of Washington, Paul G. Allen School · June 2
 ## Selected work
 
 **[RAG Support System](https://github.com/StevenMC06/RAG-support-system)**  
-Document ingestion with Next.js, TypeScript, PostgreSQL, Prisma, and AWS S3. PDF upload, extraction, and chunk storage are implemented; embeddings, retrieval, and question answering are next.
+Development prototype for document ingestion and cited question answering with Next.js, TypeScript, PostgreSQL (pgvector), Prisma, and AWS S3. Upload, extraction, chunking, embeddings, vector search, and cited streaming chat with a Stop button are implemented, with Vitest tests, CI, a Dockerfile, Docker Compose, and `/api/health`. EC2 deployment notes are written; the instance is not deployed yet.
 
 **Personal AI Orchestration Layer**  
-Exploring model routing, agent execution, and reliability across AI workflows. Repository and implementation notes will be added after a code review.
+A private Python agent swarm: a planner splits work, workers execute, and auditors from another model family review it (up to three revisions) before drafts go to a human approval queue. Routing uses OpenRouter and Codex, with local Ollama for the dashboard front desk, a cost ledger with a daily budget cap, a durable job queue, and 75 tests in CI. The code is private and available on request.
 
 **[Casefile](https://github.com/StevenMC06/burglary-backlog-case)**  
 A team-built, synthetic-data investigation prototype with a Rust verification engine and agent tooling. See the repository for architecture, demos, evaluation methods, and limitations.
