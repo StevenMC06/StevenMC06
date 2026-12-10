@@ -4,6 +4,11 @@ Building toward AI infrastructure engineering: systems and developer tools that 
 
 [LinkedIn](https://www.linkedin.com/in/stevenmcarmona/) · [GitHub](https://github.com/StevenMC06)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./portrait-dark.svg">
+  <img alt="Animated dithered portrait in a cowboy hat and sunglasses" src="./portrait-light.svg" width="330">
+</picture>
+
 ## About
 
 My work has grown from application development and business automation into the infrastructure behind AI applications. At Duracell, I work on AI-powered workflows and internal tools. Previously at Propper AI, I worked on Salesforce integrations, document automation, and API-driven backend workflows.
