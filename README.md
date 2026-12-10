@@ -11,7 +11,7 @@ Building toward AI infrastructure engineering: systems and developer tools that 
 
 ## About
 
-My work has grown from application development and business automation into the infrastructure behind AI applications. At Duracell, I work on AI-powered workflows and internal tools. Previously at Propper AI, I worked on Salesforce integrations, document automation, and API-driven backend workflows.
+My work has grown from application development and business automation into the infrastructure behind AI applications. I'm interested in the development of our systems and progression to building secure platforms in the new age of AI Agents. At Duracell, I work on AI-powered workflows and internal tools. Previously at Propper AI, I worked on Salesforce Application and integration, document automation, and API-driven backend workflows. Still lots to learn in a forever growing space but eager to continue!
 
 Computer Science at the University of Washington, Paul G. Allen School · June 2028.
 
@@ -21,14 +21,18 @@ Computer Science at the University of Washington, Paul G. Allen School · June 2
 Document ingestion with Next.js, TypeScript, PostgreSQL, Prisma, and AWS S3. PDF upload, extraction, and chunk storage are implemented; embeddings, retrieval, and question answering are next.
 
 **Personal AI Orchestration Layer**  
-Exploring model routing, agent execution, and reliability across AI workflows. Repository and implementation notes will be added after a code review.
+Exploring model routing, agent execution, and reliability across AI workflows. Local AI Gateway with loggin, evals, and costs. Python, Next.js, Codex CLI.
 
 **[Casefile](https://github.com/StevenMC06/burglary-backlog-case)**  
 A team-built, synthetic-data investigation prototype with a Rust verification engine and agent tooling. See the repository for architecture, demos, evaluation methods, and limitations.
 
 ## Interests
+Technical: 
 
-Agent infrastructure · reliable workflow execution · retrieval systems · developer experience.
+Agent infrastructure · Future platforms of the new web · retrieval systems · developer experience
+
+Non-Techincal:
+Watches · Learning Chess · Jazz · Travel
 
 ## Open source
 
@@ -36,4 +40,4 @@ Preparing to contribute to AI infrastructure and developer tooling. Contribution
 
 ## Portfolio
 
-A dedicated portfolio refresh is next: concise project case studies, architecture, and engineering decisions. Website link coming after the existing site is reviewed.
+{}
